@@ -1,14 +1,17 @@
 {
     "id": "communicator_client",
-    "name": "Communicator client (Dev)",
     "version": "1.10.1",
     "author": "tom",
-    "description": "Fixed failed connection throwing type error",
+    "name": "Communicator client (Dev)",
     "dependencies": [
         {
             "id": "communicator",
             "min": "1.10.0"
         }
     ],
-    "operatingSystems": []
+    "minCliVersion": "2.2.0",
+    "minPhpVersion": "8.3.0",
+    "operatingSystems": [],
+    "architectures": [],
+    "description": "Fixed failed connection throwing type error"
 }
